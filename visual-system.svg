@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1120" viewBox="0 0 1440 1120" role="img" aria-labelledby="title desc" lang="zh-Hant" xml:lang="zh-Hant">
+  <title id="title">三國・虎牢鬥陣｜視覺識別與戰鬥介面規範</title>
+  <desc id="desc">以關樓、落日、軍旗為原創徽記，下方列出六枚色票及戰鬥介面示意。青方在左，赤方在右，倒數居中；體力條在氣條上方。體力數字、必殺就緒標籤及方別圖章為設計提案。</desc>
+  <defs>
+    <style>
+      text{font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;fill:#fef4e1}
+      .serif{font-family:"Songti TC","Noto Serif TC","PMingLiU",serif;font-weight:900}
+      .mono{font-family:"SFMono-Regular",Consolas,monospace;font-variant-numeric:tabular-nums}
+      .dim{fill:#c3b6a1}.gold{fill:#f1cc83}.jade{fill:#a5e585}.red{fill:#ffae7a}
+      .caps{font-size:11px;letter-spacing:2.8px;font-weight:700}.fine{font-size:12px;letter-spacing:.65px}.spec{font-size:13px;letter-spacing:.35px}.section{font-size:23px;letter-spacing:2px;font-weight:700}.bold{font-weight:700}
+    </style>
+    <linearGradient id="heroBg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#211c21"/><stop offset=".55" stop-color="#2d2026"/><stop offset="1" stop-color="#15151d"/></linearGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#f3c784"/><stop offset=".74" stop-color="#c16e52"/><stop offset="1" stop-color="#844046"/></linearGradient>
+    <linearGradient id="bronze" x2="0" y2="1"><stop stop-color="#fff0c4"/><stop offset=".52" stop-color="#e8b877"/><stop offset="1" stop-color="#ab694c"/></linearGradient>
+    <linearGradient id="hpLeft"><stop stop-color="#4d9277"/><stop offset="1" stop-color="#a5e585"/></linearGradient>
+    <linearGradient id="hpRight"><stop stop-color="#f6a260"/><stop offset="1" stop-color="#d64f4a"/></linearGradient>
+    <pattern id="weave" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M-2 2 2-2m-2 10 8-8m0 10 2-2" fill="none" stroke="#f1cc83" stroke-opacity=".11" stroke-width=".6"/></pattern>
+    <pattern id="slashes" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M-2 2 2-2M0 8 8 0m-2 10 4-4" fill="none" stroke="#f1bd52" stroke-opacity=".35"/></pattern>
+    <pattern id="hudGrid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M0 30V0H30" fill="none" stroke="#b09981" stroke-opacity=".1"/></pattern>
+    <clipPath id="heroClip"><rect x="72" y="108" width="1296" height="354" rx="3"/></clipPath>
+    <g id="crest" stroke-linejoin="round">
+      <path d="M0-103 97-49 97 49 0 103-97 49-97-49Z" fill="#191820" stroke="#f1cc83" stroke-width="1.5"/>
+      <path d="M0-92 86-44 86 44 0 92-86 44-86-44Z" fill="none" stroke="#c98568" stroke-width="1"/>
+      <circle cx="0" cy="-15" r="49" fill="url(#sun)"/>
+      <path d="M-48-14h96m-93 11h90m-82 11h74" fill="none" stroke="#72353c" stroke-width="1" opacity=".6"/>
+      <path d="M-82 31h164v24L0 92l-82-37Z" fill="#24202a"/>
+      <path d="M-78 29h13v-9h13v9h13v-9h13v9h52v-9h13v9h13v-9h13v9h13v15H-78Z" fill="#613637" stroke="#d39c71" stroke-width="1.2"/>
+      <path d="M-46 47h92M-69 37h20m98 0h20M-50 56h24m52 0h24m-61 18h22" fill="none" stroke="#d39c71" stroke-opacity=".65"/>
+      <path d="M-29 53V6h58v47Z" fill="#231b23" stroke="#d6a572" stroke-width="1.4"/>
+      <path d="M-46 8-33 2-21-4 0-24 21-4 33 2 46 8 31 10h-62Z" fill="url(#bronze)" stroke="#211b22" stroke-width="1.4"/>
+      <path d="M-29 16h58m-49 8h7m26 0h7M-10 52V39a10 10 0 0 1 20 0v13" fill="none" stroke="#f1cc83" stroke-width="1.5"/>
+      <path d="M-70 24V-36m140 60v-60" fill="none" stroke="#f1cc83" stroke-width="1.5"/>
+      <path d="M-69-34h19l-7 9 5 9-17-4Zm138 0H50l7 9-5 9 17-4Z" fill="#a34846" stroke="#e6a777" stroke-width="1"/>
+      <path d="m0-103 4 8-4 8-4-8ZM0 80l4 8-4 8-4-8Z" fill="#f1cc83"/>
+    </g>
+    <g id="diamond"><path d="M0-5 5 0 0 5-5 0Z" fill="currentColor"/></g>
+  </defs>
+
+  <rect width="1440" height="1120" fill="#121419"/>
+  <path d="M0 0h1440v5H0Z" fill="#aa593f"/><path d="M72 92H1368" stroke="#514238"/>
+  <path d="M72 33h32v32H72Z" fill="#873d3e" stroke="#cc896b"/><path d="M78 39h20v20H78Z" fill="none" stroke="#efc792" stroke-opacity=".7"/>
+  <text x="88" y="55" text-anchor="middle" class="serif" font-size="15">陣</text>
+  <text x="119" y="49" class="bold" font-size="18" letter-spacing="1.5">戰場視覺手冊</text>
+  <text x="120" y="69" class="mono caps dim">THREE KINGDOMS / ARENA BRAWL</text>
+  <text x="1368" y="49" text-anchor="end" class="mono caps gold">ART DIRECTION / 01</text>
+  <text x="1368" y="69" text-anchor="end" class="fine dim">識別設計與介面提案</text>
+
+  <g clip-path="url(#heroClip)">
+    <rect x="72" y="108" width="1296" height="354" fill="url(#heroBg)"/>
+    <rect x="72" y="108" width="1296" height="354" fill="url(#weave)" opacity=".38"/>
+    <g fill="none" stroke="#cc8d70" opacity=".23">
+      <circle cx="1071" cy="303" r="174"/><circle cx="1071" cy="303" r="160" stroke-dasharray="1 7"/><circle cx="1071" cy="303" r="118"/>
+      <path d="M893 303h356m-178-181v360m-109-288 218 218m0-218L962 412" stroke-width=".7"/>
+    </g>
+    <path d="m650 427 109-45 57 13 87-33 105 48 82-26 70 24 125-60 99 32v84H650Z" fill="#744450" opacity=".22"/>
+    <path d="m563 460 208-43 64 15 88-18 85 17 81-19 77 13 138-50 67 29v58Z" fill="#121419" opacity=".59"/>
+    <path d="M96 133h23m-23 0v22m1248-22h-23m23 0v22M96 437h23m-23 0v-22m1248 22h-23m23 0v-22" fill="none" stroke="#e3aa78" opacity=".65"/>
+    <path d="M838 151v268" stroke="#ad785b" stroke-opacity=".36"/>
+    <text x="127" y="166" class="mono caps gold">01 / PRIMARY LOCKUP</text>
+    <text x="128" y="245" class="serif gold" font-size="39" letter-spacing="10">三國</text>
+    <path d="M236 232h146m-3-3 3 3 3-3-3-3Z" fill="none" stroke="#ba825c"/>
+    <text x="121" y="339" class="serif" font-size="89" letter-spacing="7" fill="#f6d7a1" style="fill:url(#bronze)">虎牢鬥陣</text>
+    <text x="132" y="371" class="mono caps dim">HULAO GATE / ARENA BRAWL</text>
+    <path d="M131 393h659" stroke="#b48567" opacity=".43"/>
+    <text x="132" y="418" class="spec dim">以關樓定地點，以落日定氣氛，以雙旗定對陣。</text>
+    <use href="#crest" transform="translate(1069 284) scale(1.13)"/>
+    <text x="1069" y="426" text-anchor="middle" class="mono caps gold">GATE CREST</text>
+  </g>
+  <rect x="72.5" y="108.5" width="1295" height="353" rx="3" fill="none" stroke="#795343"/>
+
+  <text x="72" y="506" class="mono caps gold">02 / PALETTE</text>
+  <text x="72" y="537" class="section">戰場色票</text>
+  <text x="1368" y="535" text-anchor="end" class="spec dim">中性色承載資訊；兩軍與必殺各有專屬色。</text>
+  <g>
+    <g transform="translate(72 556)"><rect width="201" height="116" rx="3" fill="#1c1d23" stroke="#45414a"/><path d="M1 3a2 2 0 0 1 2-2h195a2 2 0 0 1 2 2v47H1Z" fill="#121419"/><path d="M0 50h201" stroke="#45414a"/><text x="14" y="77" class="bold" font-size="16">玄鐵墨</text><text x="187" y="76" text-anchor="end" class="mono fine dim">#121419</text><text x="14" y="101" class="fine dim">背景／介面底板</text></g>
+    <g transform="translate(291 556)"><rect width="201" height="116" rx="3" fill="#1c1d23" stroke="#45414a"/><path d="M1 3a2 2 0 0 1 2-2h195a2 2 0 0 1 2 2v47H1Z" fill="#fef4e1"/><text x="14" y="77" class="bold" font-size="16">米宣白</text><text x="187" y="76" text-anchor="end" class="mono fine dim">#FEF4E1</text><text x="14" y="101" class="fine dim">主文字／資訊標籤</text></g>
+    <g transform="translate(510 556)"><rect width="201" height="116" rx="3" fill="#1c1d23" stroke="#45414a"/><path d="M1 3a2 2 0 0 1 2-2h195a2 2 0 0 1 2 2v47H1Z" fill="#f1cc83"/><text x="14" y="77" class="bold" font-size="16">鑄銅金</text><text x="187" y="76" text-anchor="end" class="mono fine dim">#F1CC83</text><text x="14" y="101" class="fine dim">識別／倒數</text></g>
+    <g transform="translate(729 556)"><rect width="201" height="116" rx="3" fill="#1c1d23" stroke="#45414a"/><path d="M1 3a2 2 0 0 1 2-2h195a2 2 0 0 1 2 2v47H1Z" fill="#a5e585"/><text x="14" y="77" class="bold" font-size="16">青軍玉</text><text x="187" y="76" text-anchor="end" class="mono fine dim">#A5E585</text><text x="14" y="101" class="fine dim">左方體力高光</text></g>
+    <g transform="translate(948 556)"><rect width="201" height="116" rx="3" fill="#1c1d23" stroke="#45414a"/><path d="M1 3a2 2 0 0 1 2-2h195a2 2 0 0 1 2 2v47H1Z" fill="#d64f4a"/><text x="14" y="77" class="bold" font-size="16">赤軍朱</text><text x="187" y="76" text-anchor="end" class="mono fine dim">#D64F4A</text><text x="14" y="101" class="fine dim">右方體力深色端</text></g>
+    <g transform="translate(1167 556)"><rect width="201" height="116" rx="3" fill="#1c1d23" stroke="#45414a"/><path d="M1 3a2 2 0 0 1 2-2h195a2 2 0 0 1 2 2v47H1Z" fill="#f1bd52"/><text x="14" y="77" class="bold" font-size="16">蓄勢琥珀</text><text x="187" y="76" text-anchor="end" class="mono fine dim">#F1BD52</text><text x="14" y="101" class="fine dim">蓄氣／必殺就緒</text></g>
+  </g>
+
+  <text x="72" y="714" class="mono caps gold">03 / COMBAT HUD</text>
+  <text x="72" y="745" class="section">戰鬥介面</text>
+  <text x="1368" y="743" text-anchor="end" class="spec dim">雙將亂鬥情境示意 ／ 數值非試玩實錄</text>
+  <rect x="72.5" y="764.5" width="1295" height="176" rx="3" fill="#1b1b22" stroke="#654d42"/>
+  <rect x="73" y="765" width="1294" height="175" fill="url(#hudGrid)"/>
+  <path d="M73 766h1294v136H73Z" fill="#121419" opacity=".63"/>
+  <path d="M109 796h24v24h-24Z" fill="#304938" stroke="#a5e585"/><text x="121" y="813" text-anchor="middle" class="fine bold jade">青</text>
+  <text x="144" y="815" class="bold" font-size="21">趙雲</text>
+  <text x="537" y="814" text-anchor="end" class="mono spec dim">76 / 98</text>
+  <path d="M1307 796h24v24h-24Z" fill="#512d31" stroke="#ffae7a"/><text x="1319" y="813" text-anchor="middle" class="fine bold red">赤</text>
+  <text x="1296" y="815" text-anchor="end" class="bold" font-size="21">呂布</text>
+  <text x="903" y="814" class="mono spec dim">42 / 110</text>
+  <rect x="109.5" y="829.5" width="427" height="15" rx="2" fill="#1a1317" stroke="#9c7f76"/>
+  <rect x="111" y="831" width="329" height="12" rx="1" fill="url(#hpLeft)"/>
+  <rect x="903.5" y="829.5" width="427" height="15" rx="2" fill="#1a1317" stroke="#9c7f76"/>
+  <rect x="1167" y="831" width="162" height="12" rx="1" fill="url(#hpRight)"/>
+  <rect x="109" y="852" width="428" height="6" rx="1" fill="#f1bd52"/>
+  <rect x="903" y="852" width="428" height="6" rx="1" fill="#3e2e2b"/>
+  <rect x="903" y="852" width="196" height="6" fill="url(#slashes)"/>
+  <rect x="1099" y="852" width="232" height="6" rx="1" fill="#f1bd52"/>
+  <text x="109" y="887" class="spec dim">友軍　關羽 <tspan class="mono">91 / 114</tspan></text>
+  <text x="1331" y="887" text-anchor="end" class="spec dim">友軍　張飛 <tspan class="mono">104 / 132</tspan></text>
+  <rect x="436" y="869" width="101" height="23" rx="2" fill="#392e21" stroke="#9e7842"/>
+  <use href="#diamond" x="448" y="880.5" style="color:#f1bd52"/><text x="461" y="885" class="fine bold gold">必殺就緒</text>
+  <path d="M669 793h102l12 12v65l-12 12H669l-12-12v-65Z" fill="#18171d" stroke="#a27651"/>
+  <path d="M664 813v-5l8-8h96l8 8v5m-112 49v5l8 8h96l8-8v-5" fill="none" stroke="#f1cc83" stroke-opacity=".37"/>
+  <text x="720" y="812" text-anchor="middle" class="fine dim">剩餘秒數</text>
+  <text x="720" y="861" text-anchor="middle" class="mono gold bold" font-size="48">67</text>
+  <path d="M73 903h1294" stroke="#493b39"/>
+  <text x="109" y="925" class="fine dim">左側條由右往左縮減</text>
+  <text x="720" y="925" text-anchor="middle" class="fine dim">雙方固定外側起點，剩餘量以條長判讀</text>
+  <text x="1331" y="925" text-anchor="end" class="fine dim">右側條由左往右縮減</text>
+
+  <g transform="translate(72 960)">
+    <path d="M0 0h1296m-864 13v63m432-63v63" stroke="#493c37"/>
+    <g transform="translate(0 0)"><text y="27" class="mono caps gold">A / 資訊層級</text><text y="51" class="spec dim">方別＋武將 → 體力 → 氣 → 副將體力。</text><text y="74" class="spec dim">副將列只在雙將亂鬥顯示。</text></g>
+    <g transform="translate(453 0)"><text y="27" class="mono caps gold">B / 現行比例</text><text y="51" class="spec dim">左右邊距各 4%；雙方欄寬各 35%；倒數居中。</text><text y="74" class="spec dim">體力條高 6–12 CSS px；氣條高 4 CSS px。</text></g>
+    <g transform="translate(886 0)"><text y="27" class="mono caps gold">C / 新增提案</text><text y="51" class="spec dim">以方別字章輔助辨色；體力加顯示當前值／上限。</text><text y="74" class="spec dim">氣滿才亮出「必殺就緒」；窄屏仍保留隊名及倒數。</text></g>
+  </g>
+  <path d="M72 1059H1368" stroke="#514238"/>
+  <text x="72" y="1086" class="mono caps dim">VISUAL SYSTEM / HULAO GATE</text>
+  <text x="1368" y="1086" text-anchor="end" class="fine dim">只供視覺規範展示，未套用至試玩版。</text>
+</svg>
